@@ -1,0 +1,17 @@
+# Environment & secrets
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Experiment artifacts & caches (keep repo clean)
+cache/
+data/
+outputs/
+*.sqlite
+*.sqlite-journal
+*.jsonl
+*.png
+*.pdf
+.DS_Store
